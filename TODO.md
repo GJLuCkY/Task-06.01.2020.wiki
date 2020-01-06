@@ -17,3 +17,8 @@
   * ProductController
   * TagController
   * FilterController
+4) Сиды
+  * Категории
+  * Продукты
+  * Фильтры и значения
+  * Тэги
